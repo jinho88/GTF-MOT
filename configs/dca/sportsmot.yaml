@@ -1,0 +1,30 @@
+SUPER_CONFIG_PATH: ./configs/r50_deformable_detr_motip_sportsmot.yaml
+DETR_FRAMEWORK: Deformable-DETR
+DCA_ENABLED: true
+DCA_LAYERS: [2, 4]  # Zero based
+DCA_WRITE_THRESHOLD: 0.5
+DCA_MEMORY_ALPHA: 0.1
+DCA_CONF_DECAY: 0.99
+# Proposed matching/read policy; tune on validation, hold fixed between fusion variants.
+DCA_OBSERVE_THRESHOLD: 0.2
+DCA_READ_THRESHOLD: 0.3
+DCA_MEMORY_TTL: 10
+DCA_MEMORY_CAPACITY: 100
+DCA_IOU_WEIGHT: 0.5
+DCA_MATCH_MIN_IOU: 0.1
+DCA_MATCH_MIN_COS: 0.65
+DCA_MATCH_MAX_COST: 0.45
+DCA_RECOVERY_MIN_COS: 0.90
+DCA_RECOVERY_COS_MARGIN: 0.05
+DCA_RECOVERY_MAX_BOX_SHIFT: 2.0  # Units of the last box width/height. Set to 0 to disable.
+AUG_REVERSE_CLIP: 0.0
+SAMPLE_INTERVALS: [1]
+DETR_CHECKPOINT_FRAMES: 0
+USE_WANDB: false
+USE_TENSORBOARD: false
+USE_DISTRIBUTED: false
+NUM_WORKERS: 0  # Portable default for Windows and Linux; increase on Linux if useful.
+AVAILABLE_GPUS: "0"
+SEED: 42
+BATCH_SIZE: 1
+ACCUMULATE_STEPS: 1

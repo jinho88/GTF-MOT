@@ -1,0 +1,5 @@
+SUPER_CONFIG_PATH: ./configs/dca/stage2.yaml
+DCA_FUSION: mean
+EXP_NAME: sportsmot_dca_mean_stage2
+OUTPUTS_DIR: ./outputs/dca_mean/stage2
+DETR_PRETRAIN: ./outputs/dca_mean/stage1/checkpoint_19.pth

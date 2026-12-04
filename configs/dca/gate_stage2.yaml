@@ -1,0 +1,5 @@
+SUPER_CONFIG_PATH: ./configs/dca/stage2.yaml
+DCA_FUSION: gate
+EXP_NAME: sportsmot_dca_gate_stage2
+OUTPUTS_DIR: ./outputs/dca_gate/stage2
+DETR_PRETRAIN: ./outputs/dca_gate/stage1/checkpoint_19.pth

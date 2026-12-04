@@ -1,0 +1,4 @@
+SUPER_CONFIG_PATH: ./configs/dca/stage1.yaml
+DCA_FUSION: mean
+EXP_NAME: sportsmot_dca_mean_stage1
+OUTPUTS_DIR: ./outputs/dca_mean/stage1
